@@ -2,8 +2,17 @@
 
 Analyse interactive des retards des trains en Suisse durant le mois d'octobre 2026 à partir des Ist-Daten d'[opentransportdata.swiss](https://opentransportdata.swiss/fr/cookbook/historic-and-statistics-cookbook/actual-data/) : 145 236 lignes de données agrégées par ligne et 1 280 540 par gare.
 
-
 **[Voir la page interactive](https://pietro96-dev.github.io/retards-trains/)**
+
+
+## Transparence sur l'usage de l'IA
+
+Ce projet a été réalisé avec l'aide de Perplexity, notamment pour la génération du code. Mon rôle a été de :
+
+- définir les besoins et l'objectif du projet (analyser les retards des trains en Suisse) ;
+- contrôler le code généré et le corriger pour l'adapter précisément à cet objectif ;
+- structurer et organiser les fichiers et les dossiers du dépôt.
+
 
 ## Contenu de la page
 
